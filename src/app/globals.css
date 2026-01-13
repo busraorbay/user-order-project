@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dx-link.dx-link-edit,
+.dx-icon-edit {
+  color: #3b82f6 !important; 
+}
+
+.dx-link.dx-link-edit:hover {
+  color: #2563eb !important; 
+}
+
+.dx-link.dx-link-delete,
+.dx-icon-trash {
+  color: #ef4444 !important; 
+}
+
+.dx-link.dx-link-delete:hover {
+  color: #dc2626 !important; 
+}
+
+.dx-link.dx-link-save,
+.dx-icon-save {
+  color: #22c55e !important;
+}
+
+.dx-link.dx-link-save:hover {
+  color: #16a34a !important; 
+}
+
+.dx-link.dx-link-cancel,
+.dx-icon-revert {
+  color: #6b7280 !important; 
+}
+
+.dx-link.dx-link-cancel:hover {
+  color: #4b5563 !important; 
+}
+
+.dx-datagrid-addrow-button .dx-icon-edit-button-addrow {
+  color: #22c55e !important;
+}
+
+.dx-icon {
+  font-size: 18px !important;
+}
+
+.dx-command-edit {
+  text-align: center !important;
+}
+
+.dx-link {
+  margin: 0 4px !important;
+  padding: 4px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 4px !important;
+  transition: all 0.2s ease !important;
+}
+
+.dx-link:hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
